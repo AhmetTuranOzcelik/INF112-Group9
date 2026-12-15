@@ -76,9 +76,9 @@ The script regenerates the `outputs/` directory. It uses fixed random seeds for 
 - `outputs/results.png`, `outputs/validation.png`: figures.
 
 ## 9. References
-- Zwietering, M. H., Jongenburger, I., Rombouts, F. M., & van ’t Riet, K. (1990). Modeling of the bacterial growth curve. *Applied and Environmental Microbiology, 56*(6), 1875–1881. https://doi.org/10.1128/aem.56.6.1875-1881.1990
-- ISO 11930:2019. *Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product.*
-- INF112 course team. (2026, December 1). Group 9 project proposal feedback (course material).
+- Zwietering, M. H., Jongenburger, I., Rombouts, F. M., & Van't Riet, K. J. A. E. M. (1990). Modeling of the bacterial growth curve. Applied and environmental microbiology, 56(6), 1875-1881.
+- Standard, I. S. O. (2012). 11930: 2012. Cosmetics—Microbiology—Evaluation of the Antimicrobial Protection of a Cosmetic Product. International Organization for Standardization (ISO): Geneva, Switzerland.
+- Acosta, M., van Erp, M., Rudolph, S., Hartig, O., Spahiu, B., Rula, A., ... & Osborne, F. (Eds.). (2026). The Semantic Web: 23rd European Semantic Web Conference, ESWC 2026, Dubrovnik, Croatia, May 10–14, 2026, Proceedings, Part I. Springer Nature.
 
 ## Full project report
 The final report is submitted separately as a PDF; complete the group details before submission.
