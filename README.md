@@ -2,7 +2,7 @@
 
 **INF112 – Python for Bioengineers | Group 9 | Fall 2026**
 
-**Authors:** Hafsa Ömer, Feyza Nur Kuşkaya, Hayrünnisa Koç, Ahmet Turan Özçelik, Büşra Özcan.
+**Authors:** Hafsa Ömer, Feyza Nur Kuşkaya, Hayrünnisa Koç, Ahmet Turan Özçelik.
 
 ## 1. Background and objective
 Water-based cosmetics may be susceptible to microbial contamination. Hyaluronic acid (HA) moisturizers motivate this project, and green tea extract is considered a potential natural preservative. We focus on *Staphylococcus aureus* because of its relevance to skin and cosmetics. Our objective is to develop and evaluate a Python workflow for growth-rate analysis and IC50 estimation using synthetic OD600 data, not to demonstrate actual preservative efficacy.
